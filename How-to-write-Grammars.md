@@ -1,6 +1,4 @@
-This document assumes some familiarity with context-free grammars. Please refer to your textbook or another resource, like <a href="https://en.wikipedia.org/wiki/Context-free_grammar">Wikipedia's article about the subject</a>.
-
-## How to write grammars
+<i>This document assumes some familiarity with context-free grammars. Please refer to your textbook or another resource, like <a href="https://en.wikipedia.org/wiki/Context-free_grammar">Wikipedia's article about the subject</a>.</i>
 
 Grammars are written similarly to the usual presentation in textbooks. Each rule consists of a nonterminal symbol, an arrow, the symbols the rule produces, and then a period. Alternative productions for a nonterminal can be written using multiple statements or written together using a vertical bar.
 
