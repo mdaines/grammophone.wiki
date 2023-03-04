@@ -39,13 +39,13 @@ Any symbol can be used as a nonterminal -- it just needs to be in the nontermina
 
 The first nonterminal is always the grammar's start symbol.
 
-A rule that produces the empty string (sometimes written as <i>A &rarr; ε</i>) is just written with no symbols between the arrow and period. Grammophone will show this with the symbol <i>ε</i>.
+A rule that produces the empty string (sometimes written as <i>A &rarr; ε</i>) is just written with no symbols between the arrow and period. Grammophone will show the sentence produced by this grammar with the symbol <i>ε</i>.
 
 ```
 A -> .
 ```
 
-A symbol can't be an empty string. Grammophone won't accept this as a valid grammar:
+However, a symbol itself can't be an empty quoted string. Grammophone won't accept this as a valid grammar:
 
 ```
 # Invalid
