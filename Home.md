@@ -1,3 +1,7 @@
+## What is Grammophone?
+
+<a href="https://mdaines.github.io/grammophone">Grammophone</a> is a client-side web app for analyzing and transforming context-free grammars. It was developed with the support and guidance of [Robin Cockett](http://pages.cpsc.ucalgary.ca/~robin/) at the [University of Calgary](http://ucalgary.ca), and it's based on his [Context Free Grammar Checker](http://smlweb.cpsc.ucalgary.ca).
+
 ## How to Write Grammars
 
 <i>This assumes some familiarity with context-free grammars. Please refer to your textbook or another resource, like <a href="https://en.wikipedia.org/wiki/Context-free_grammar">Wikipedia's article about the subject</a>.</i>
