@@ -62,7 +62,7 @@ A -> a | b .
 A : a | b ;
 ```
 
-You can add comments using the # character:
+You can add comments using the `#` character:
 
 ```
 # This grammar is LL(1)
