@@ -52,7 +52,7 @@ However, a symbol itself can't be an empty quoted string. Grammophone won't acce
 A -> "" .
 ```
 
-Instead of the arrow and period, you can use colon and semicolon, like in Bison. These are the same grammar:
+Instead of the arrow and period, you can use colon and semicolon, like in Yacc or Bison. These are the same grammar:
 
 ```
 A -> a | b .
